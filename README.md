@@ -28,7 +28,7 @@ For a more in depth look, I was able to get the error just under 10% with a dime
 
 ![alt text](image-1.png)
 
-In conclusion, we were able to approximate this 30 billion entry matrix through our randomization algorithm. Despite only using a fifth of the matrix, we still achieved 90% accuracy which is quite interesting. 
+In conclusion, we were able to approximate this 30 billion entry matrix through our randomization algorithm. Despite only using a fifth of the matrix, we still achieved 90% accuracy which is quite interesting. As for NLP, such as this dataset was used for, I think that the small loss is quite worth the large difference in computational costs. Though for some datasets that need more precision or are much more than sparse matricies, this may harder to implement.
 
 To run: 
 
